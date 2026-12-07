@@ -7,7 +7,7 @@
     "userInterfaceStyle": "light",
     "web": {
       "bundler": "metro",
-      "output": "static",
+      "output": "single",
       "name": "Knit Log",
       "shortName": "Knit Log",
       "themeColor": "#f6f1e9",
